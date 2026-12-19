@@ -1,6 +1,6 @@
 # Sherzod Kuchkarov
 
-I have built full-stack web products for 20 years.
+I have lived in Japan and built full-stack web products for 20 years.
 
 - **Now:** identity management at Cybozu. TypeScript, React, TanStack, gRPC.
 - **Before:** an A/B testing platform at freee, map tools at Colopl, iPhone games at Kayac.
